@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bahasa Pemrograman C</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- ICON -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #c9d8ff, #eef3ff);
+      background-attachment: fixed;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .header {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.4);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    .header img {
+      width: 45px;
+      height: 45px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #1f3c88;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.4);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: left;
+      border: 1px solid rgba(255,255,255,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .title i {
+      font-size: 20px;
+      color: #2b7cff;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      color: #2b7cff;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    code {
+      background: rgba(0,0,0,0.05);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      margin: 10px auto;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      background: #2b7cff;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <img src="bahasaC.png" alt="Logo C">
+    <h1>Mengenal Dasar Bahasa Pemrograman C 🖋️</h1>
+  </div>
+
+  <!-- PENGERTIAN -->
+  <div class="card">
+    <span class="tag">Pengertian</span>
+    <div class="title">
+      <i class="ri-book-open-line"></i>
+      <h2>Apa Itu Bahasa Pemrograman?</h2>
+    </div>
+    <p>
+      Bahasa pemrograman adalah sistem instruksi dan aturan yang digunakan untuk menulis program komputer.
+      Bahasa ini memungkinkan manusia memberikan perintah kepada komputer agar dapat menjalankan tugas tertentu.
+    </p>
+  </div>
+
+  <!-- BAHASA C -->
+  <div class="card">
+    <span class="tag">Bahasa C</span>
+    <div class="title">
+      <i class="ri-code-s-slash-line"></i>
+      <h2>Apa Itu Bahasa C?</h2>
+    </div>
+    <p>
+      Bahasa C adalah bahasa pemrograman komputer general-purpose dan prosedural tingkat tinggi yang dikembangkan oleh Dennis Ritchie pada awal 1970-an. 
+      C terkenal karena efisiensi, kontrol memori tingkat rendah, dan kecepatannya, menjadikannya standar untuk sistem operasi, embedded system, dan aplikasi berkinerja tinggi.
+    </p>
+  </div>
+
+  <!-- TEMPLATE -->
+  <div class="card">
+    <span class="tag">Template</span>
+    <div class="title">
+      <i class="ri-terminal-box-line"></i>
+      <h2>Template Bahasa C</h2>
+    </div>
+    <img src="templateC.jpeg" alt="Tipe Data">
+    <p>
+      a). <code>#include</code> merupakan perintah yang digunakan untuk memanggil library <b>stdio.h</b> 
+      yang berfungsi menyediakan fungsi input (<code>scanf</code>) dan output (<code>printf</code>).
+    </p>
+
+    <p>
+      b). <code>int main()</code> merupakan fungsi utama untuk menuliskan deklarasi variabel, konstanta, 
+      fungsi, prosedur, dan algoritma.
+    </p>
+
+    <p>
+      c). Tanda <code>//</code> (double slash) digunakan untuk menuliskan komentar. 
+      Ini merupakan bagian yang tidak akan dieksekusi oleh komputer.
+    </p>
+  </div>
+
+  <!-- TIPE DATA -->
+  <div class="card">
+    <span class="tag">Data</span>
+    <div class="title">
+      <i class="ri-database-2-line"></i>
+      <h2>Tipe Data</h2>
+    </div>
+
+    <p>
+      Tipe data adalah jenis data yang digunakan dalam pemrograman untuk menentukan nilai yang dapat disimpan.
+    </p>
+
+    <img src="aBuatTipedata.jpeg" alt="Tipe Data">
+  </div>
+
+  <!-- VARIABEL -->
+  <div class="card">
+    <span class="tag">Variabel</span>
+    <div class="title">
+      <i class="ri-braces-line"></i>
+      <h2>Deklarasi Variabel</h2>
+    </div>
+
+    <p>Berikut beberapa aturan deklarasi variabel:</p>
+
+    <p>
+      a. Nama untuk variabel tidak boleh spasi, untuk memisahkan kata bisa dengan menggunakan tanda garis bawah.
+    </p>
+
+    <p>
+      Contoh:<br>
+      ✅ nama_lengkap<br>
+      ❎ nama lengkap
+    </p>
+
+    <p>
+      b. Tidak memberi nama variabel dengan nama fungsi standar yang sudah didefinisikan oleh bahasa pemrograman tertentu. 
+      Misalnya, memberi nama variabel dengan nama fungsi scanf, printf, maupun dengan nama library seperti stdlib.h.
+    </p>
+
+    <p>
+      c. Tidak menuliskan nama variabel diawali dengan angka dan karakter, namun angka atau karakter dapat digunakan jika diawali dengan alfabet.
+    </p>
+
+    <p>
+      d. variabel tidak diawali kata-kata mewakili perintah seperti if, while, for, case, dan perintah lainnya.
+    </p>
+
+    <p>
+      e. Memberi nilai pada variabel maupun mendeklarasikannya tanpa nilai
+    </p>
+
+    <p>Contoh:</p>
+
+    <p>
+      Variabel Tanpa Nilai:<br>
+      <code>int bilangan1;</code>
+    </p>
+
+    <p>
+      Variabel dengan Nilai yang Didefinisikan (Konstanta):<br>
+      <code>int bilangan2 = 2;</code>
+    </p>
+  </div>
+
+  <!-- OPERATOR -->
+  <div class="card">
+    <span class="tag">Operator</span>
+    <div class="title">
+      <i class="ri-calculator-line"></i>
+      <h2>Operator</h2>
+    </div>
+
+    <p>
+      Operator merupakan simbol yang digunakan untuk memberitahu compiler untuk melakukan operasi, 
+      baik itu operasi aritmetika, operasi relasional, maupun operasi logika.
+    </p>
+
+    <p><b>a. Operasi Aritmetika</b></p>
+    <p>
+      Operator ini digunakan untuk perhitungan matematis seperti penjumlahan, pengurangan, 
+      perkalian, pembagian, dan modulus.
+    </p>
+    <img src="Aritmetika.jpeg">
+
+    <p><b>b. Operator Relasional</b></p>
+    <p>
+      Digunakan untuk membandingkan dua variabel yang akan menghasilkan tipe data boolean, 
+      yaitu true or false.
+    </p>
+    <img src="aRelasional.jpeg">
+
+    <p><b>c. Operator Logika</b></p>
+    <p>
+      Digunakan untuk menghubungkan dua ungkapan atau lebih yang akan menghasilkan nilai true atau false.
+    </p>
+    <img src="aLogika.jpeg">
+  </div>
+
+</div>
+
+</body>
+</html>
